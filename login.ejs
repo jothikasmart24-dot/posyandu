@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Posyandu</title>
+    <style>
+        body { font-family: sans-serif; background: #eef2f3; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); width: 320px; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background: #2ecc71; border: none; color: white; font-weight: bold; border-radius: 6px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Login Posyandu</h2>
+        <% if (error) { %><p style="color: red;"><%= error %></p><% } %>
+        <form action="/login" method="POST">
+            <input type="text" name="username" required placeholder="Username (kader1)">
+            <input type="password" name="password" required placeholder="Password (12345)">
+            <button type="submit">Masuk</button>
+        </form>
+    </div>
+</body>
+</html>
